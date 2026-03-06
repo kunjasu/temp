@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>temp avg</h1>
+    <p id="temp"></p>
+    <script>
+        function addtemp(a,b){
+            return a+b;
+        }
+        function avgtemp(a,b){
+            return addtemp(a,b)/2;
+        }
+        let result=avgtemp(10,100);
+        document.getElementById("temp").innerHTML("avg temp="+result+"C")
+    </script>
+</body>
+</html>
